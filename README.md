@@ -1777,14 +1777,6 @@ git push origin feature/your-feature
 
 For changes involving model architecture, tokenizer behavior, dataset format, or checkpoint compatibility, include a clear explanation of the impact.
 
-## License
-
-Repository ini belum menyertakan file `LICENSE` yang dapat digunakan untuk memastikan ketentuan distribusinya.
-
-Sebelum menetapkan lisensi, tambahkan file lisensi yang sesuai dan periksa hak penggunaan dataset serta seluruh dependency.
-
-## Project Status
-
 **EL AI is an experimental language model project under active development.**
 
 The current implementation provides a functional foundation for:
