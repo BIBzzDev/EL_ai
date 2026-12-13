@@ -1,0 +1,5 @@
+# Semua library gratis dan open-source.
+# Untuk PyTorch versi CPU saja (lebih ringan, ~200 MB), lihat README bagian instalasi.
+torch>=2.0.0,<3.0.0
+numpy>=1.23,<3.0
+PyYAML>=6.0,<7.0

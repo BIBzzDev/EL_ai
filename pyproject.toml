@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "el-ai"
+version = "2.0.0"
+description = "An educational, local decoder-only Transformer language model."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "torch>=2.0.0,<3.0.0",
+  "numpy>=1.23,<3.0",
+  "PyYAML>=6.0,<7.0",
+]
+
+[project.scripts]
+el-ai = "el.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

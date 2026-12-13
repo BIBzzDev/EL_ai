@@ -1,0 +1,61 @@
+# ============================================================
+# KONFIGURASI EL
+# Semua nilai di sini benar-benar dipakai oleh kode.
+# Path relatif dihitung dari folder proyek EL/.
+# ============================================================
+
+project:
+  name: EL
+  display_name: EL - Asisten AI Eksperimental
+  language: id
+
+paths:
+  datasets_dir: datasets
+  train_file: datasets/train.jsonl
+  validation_file: datasets/validation.jsonl
+  test_file: datasets/test.jsonl
+  checkpoint_dir: storage/checkpoints
+  tokenizer_dir: storage/tokenizer
+  log_dir: logs
+
+tokenizer:
+  # Batas MAKSIMAL ukuran vocabulary. Ukuran sebenarnya = jumlah token unik
+  # di dataset (sudah termasuk 5 special token), dibatasi angka ini.
+  max_vocab_size: 8000
+  min_frequency: 1        # token yang muncul kurang dari ini menjadi <unk>
+  lowercase: true         # true = "Halo" dan "halo" dianggap sama
+
+model:
+  # Arsitektur: Transformer decoder (gaya GPT) dengan pre-LayerNorm.
+  # CATATAN: setelah training pertama, parameter arsitektur di bawah
+  # (kecuali dropout) dikunci oleh checkpoint. Ubah = training dari awal.
+  embedding_dim: 128      # harus habis dibagi num_heads
+  num_layers: 3           # jumlah blok Transformer (hidden layers)
+  num_heads: 4
+  context_length: 64      # panjang maksimum urutan token (pertanyaan + jawaban)
+  ff_dim: 512             # lebar hidden layer feed-forward
+  dropout: 0.1
+  activation: gelu        # gelu | relu | tanh | silu
+
+training:
+  optimizer: adamw        # adamw | adam | sgd
+  learning_rate: 0.002
+  min_learning_rate: 0.0002
+  lr_schedule: cosine     # cosine | constant
+  warmup_steps: 40
+  weight_decay: 0.01
+  batch_size: 16
+  grad_accum_steps: 1     # naikkan jika RAM/VRAM kecil (batch efektif = batch_size x ini)
+  epochs: 150
+  grad_clip: 1.0          # 0 = nonaktif
+  patience: 40            # berhenti jika val loss tidak membaik selama N epoch (0 = nonaktif)
+  log_every_epochs: 5     # tampilkan progress setiap N epoch (epoch pertama & terakhir selalu tampil)
+  loss_on_answer_only: true   # true = loss hanya dihitung pada token jawaban
+  seed: 42
+  device: auto            # auto | cpu | cuda
+
+generation:
+  checkpoint: best        # best | last  (checkpoint yang dipakai chat/evaluate)
+  max_new_tokens: 48
+  temperature: 0.7        # 0 = greedy (selalu token paling mungkin)
+  top_k: 10               # 0 = nonaktif

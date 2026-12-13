@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime artifacts (keep directory placeholders)
+logs/*.log
+storage/checkpoints/*.pt
+storage/checkpoints/*.pth
+storage/checkpoints/*.json
+storage/tokenizer/*.json
+
+# Build artifacts
+build/
+dist/
