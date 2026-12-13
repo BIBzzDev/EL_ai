@@ -19,36 +19,6 @@
 
 ---
 
-## Table of Contents
-
-- [Overview](#overview)
-- [Project Goals](#project-goals)
-- [Key Features](#key-features)
-- [Technology Stack](#technology-stack)
-- [System Architecture](#system-architecture)
-- [Project Structure](#project-structure)
-- [How EL AI Works](#how-el-ai-works)
-- [Model Architecture](#model-architecture)
-- [Tokenizer System](#tokenizer-system)
-- [Dataset System](#dataset-system)
-- [Training Pipeline](#training-pipeline)
-- [Checkpoint Management](#checkpoint-management)
-- [Inference and Text Generation](#inference-and-text-generation)
-- [Configuration](#configuration)
-- [Installation](#installation)
-- [Getting Started](#getting-started)
-- [Command Reference](#command-reference)
-- [Adding New Knowledge](#adding-new-knowledge)
-- [Evaluation](#evaluation)
-- [Testing](#testing)
-- [Troubleshooting](#troubleshooting)
-- [Limitations](#limitations)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [License](#license)
-
----
-
 ## Overview
 
 **EL AI (Experimental Language Model)** adalah proyek pengembangan *language model* berbasis neural network yang dibangun menggunakan Python dan PyTorch.
