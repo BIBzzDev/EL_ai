@@ -21,7 +21,7 @@
 
 ## Overview
 
-**EL AI  adalah proyek pengembangan *language model* berbasis neural network yang dibangun menggunakan Python dan PyTorch.
+**EL AI**  adalah proyek pengembangan *language model* berbasis neural network yang dibangun menggunakan Python dan PyTorch.
 
 Proyek ini mengimplementasikan arsitektur **Decoder-only Transformer** dengan pendekatan *autoregressive language modeling*. Model dilatih menggunakan pasangan teks `input` dan `output` dari dataset lokal untuk mempelajari pola bahasa dan menghasilkan token berikutnya berdasarkan konteks sebelumnya.
 
