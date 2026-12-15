@@ -1,6 +1,6 @@
  <div align="center">
 
-# EL AI — Experimental Language Model
+# EL AI 
 
 ### Build · Train · Evaluate · Generate
 
@@ -21,7 +21,7 @@
 
 ## Overview
 
-**EL AI (Experimental Language Model)** adalah proyek pengembangan *language model* berbasis neural network yang dibangun menggunakan Python dan PyTorch.
+**EL AI  adalah proyek pengembangan *language model* berbasis neural network yang dibangun menggunakan Python dan PyTorch.
 
 Proyek ini mengimplementasikan arsitektur **Decoder-only Transformer** dengan pendekatan *autoregressive language modeling*. Model dilatih menggunakan pasangan teks `input` dan `output` dari dataset lokal untuk mempelajari pola bahasa dan menghasilkan token berikutnya berdasarkan konteks sebelumnya.
 
@@ -49,7 +49,7 @@ EL AI dirancang agar dapat dikembangkan secara bertahap. Dataset dapat ditambahk
 | Property | Value |
 |---|---|
 | Project | EL AI |
-| Full Name | Experimental Language Model |
+| Full Name | EL AI |
 | Package Name | `el-ai` |
 | Current Version | `2.0.0` |
 | Language | Python |
